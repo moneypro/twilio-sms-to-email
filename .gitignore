@@ -1,0 +1,6 @@
+.env
+config.json
+*.zip
+build/
+__pycache__/
+*.pyc

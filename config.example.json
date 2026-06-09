@@ -1,0 +1,5 @@
+{
+  "email_from": "sms@your-verified-domain.com",
+  "email_to": "destination@example.com",
+  "phone_number": "+1XXXXXXXXXX"
+}
